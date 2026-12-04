@@ -11,6 +11,8 @@ Each folder is one topic: the code reproduces every number we computed ourselves
 | [Little's Law](littles-law/) | Arrivals × stay gives 100 beds in use; a bed on 95% of days needs 117; cut to 105 and half the patients board in the ER | [Read on Substack](https://thenetworkscientist.substack.com/p/how-does-a-hospital-know-how-many) |
 | [Queueing and utilization](queueing/) | Why waits explode as a server gets busier, checked three ways | [Read on Substack](https://thenetworkscientist.substack.com/p/why-the-line-doubles-when-the-barista) |
 | [Economic order quantity](economic-order-quantity/) | Why one 30-roll pack fits most homes: the flat-bottomed cost curve and the square-root rule, checked three ways | [Read on Substack](https://thenetworkscientist.substack.com/p/why-costco-makes-you-buy-30-rolls) |
+| [Facility location](facility-location/) | Why the best single site is the median, not the middle, and what fairness costs when you place three hubs, checked three ways | [Read on Substack](https://thenetworkscientist.substack.com/p/why-the-best-spot-for-a-warehouse) |
+| [Food bank case](food-bank-case/) | Season 2's running case: one real 12-county food bank network, one new layer each week (this week: where three hubs go) | [Read on Substack](https://thenetworkscientist.substack.com/p/why-the-best-spot-for-a-warehouse) |
 
 ## How to use any folder
 ```bash
