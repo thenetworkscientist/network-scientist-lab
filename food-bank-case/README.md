@@ -1,11 +1,11 @@
 
 # Food bank case
 
-Season 2's running case: one real food bank network, one new layer each week. The question every week: if you ran this network, where would the hubs go, how would the trucks run, and what breaks first?
+A running case: one real food bank network, one new layer each week. The question every week: if you ran this network, where would the hubs go, how would the trucks run, and what breaks first?
 
 The network: the North Texas Food Bank's 12-county service area, as described in its own public pages. This is what public data suggests, never a critique of how the food bank actually works. No contact with the organization, no internal data.
 
-![This week: three hubs, need-weighted](fig_case_map.png)
+![Three hubs, need-weighted](fig_case_map.png)
 
 ## Layer 1: where should three hubs go? (facility location)
 ```bash
