@@ -12,8 +12,7 @@ Each folder is one topic: the code reproduces every number we computed ourselves
 | [Queueing and utilization](queueing/) | Why waits explode as a server gets busier, checked three ways | [Read on Substack](https://thenetworkscientist.substack.com/p/why-the-line-doubles-when-the-barista) |
 | [Economic order quantity](economic-order-quantity/) | Why one 30-roll pack fits most homes: the flat-bottomed cost curve and the square-root rule, checked three ways | [Read on Substack](https://thenetworkscientist.substack.com/p/why-costco-makes-you-buy-30-rolls) |
 | [Facility location](facility-location/) | Why the best single site is the median, not the middle, and what fairness costs when you place three hubs, checked three ways | [Read on Substack](https://thenetworkscientist.substack.com/p/why-the-best-spot-for-a-warehouse) |
-| [Food bank case](food-bank-case/) | Season 2's running case: one real 12-county food bank network, one new layer each week (this week: where three hubs go) | [Read on Substack](https://thenetworkscientist.substack.com/p/why-the-best-spot-for-a-warehouse) |
-
+| [Food bank case](food-bank-case/) | A running case on one real 12-county food bank network, one new layer per topic (first layer: where three hubs go) | [Read on Substack](https://thenetworkscientist.substack.com/p/why-the-best-spot-for-a-warehouse) |
 ## How to use any folder
 ```bash
 cd <topic-folder>
