@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pulp==2.9.0
+osmnx==2.2.0
+networkx
+scipy
+scikit-learn

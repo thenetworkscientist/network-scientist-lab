@@ -1,4 +1,4 @@
-"""Pull once, freeze, record the date (Season 2 freeze rule). Run on the Mac.
+"""Pull once, freeze, record the date (freeze rule: one pull for the whole running case). Run on the Mac.
 
 Sources (public, US Census Bureau, TIGERweb, Census 2020 layer):
 - Census tracts (layer 6): GEOID, POP100 (2020 count), internal point.
@@ -42,7 +42,7 @@ def main():
     (OUT / "PULLED.md").write_text(
         f"Pulled {datetime.date.today().isoformat()} from {BASE} (layers 6 and 26).\n"
         f"{len(tracts)} tracts, {sum(int(a['POP100']) for a in tracts):,} people (Census 2020 counts).\n"
-        "Frozen for Season 2: do not re-pull mid-season.\n")
+        "Frozen for the running case: do not re-pull.\n")
     print(f"{len(tracts)} tracts, 12 seats saved to {OUT}")
 
 
